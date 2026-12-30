@@ -1,0 +1,3 @@
+*.dSYM
+*_matrix_multiply
+benchmark_fast_math
